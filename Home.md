@@ -7,3 +7,4 @@
 # Slides
 
 - [Intro Materia](https://fisadev.github.io/tap/slides/intro_materia.html)
+- [Performance](https://fisadev.github.io/tap/slides/performance.html)
