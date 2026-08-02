@@ -17,7 +17,7 @@
 - Multiprocessing
 - Multithreading
 - Asincronismo
-- Memoria compartida, referencias vs values, problemas típicos
+- Memoria compartida, problemas típicos
 - Comunicación entre corrutinas/procesos/hilos
 
 ### Unidad 3: arquitectura de la web
