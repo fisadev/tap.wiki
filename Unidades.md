@@ -22,11 +22,10 @@
 
 ### Unidad 3: arquitectura de la web
 
-- Cliente/servidor y protocolo HTTP por dentro, HTTP 2.0
+- Cliente/servidor y protocolo HTTP por dentro, HTTP 2.0, HTTPS
 - Manejo de estado, cookies, privacidad
-- SSL
+- Cómo funciona por dentro un servidor web
 - DNS
-- Cómo funciona realmente una app/servidor web
 
 ### Unidad 4: texto
 
