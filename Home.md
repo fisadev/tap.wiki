@@ -10,3 +10,4 @@
 - [Performance](https://fisadev.github.io/tap/slides/performance.html)
 - [Concurrencia y Paralelismo](https://fisadev.github.io/tap/slides/concurrency.html)
 - [Arquitectura de la Web](https://fisadev.github.io/tap/slides/web.html)
+- [Texto y búsqueda](https://fisadev.github.io/tap/slides/text.html)
