@@ -37,7 +37,6 @@
 - Git, branches, tags, merge vs rebase, y git flow
 - Pull/Merge requests, reviews de código
 - Unit testing, TDD, Continuous Integration/Deployment
-- Sistemas de tickets, documentación típica
 - IA en el proceso de desarrollo
 
 ### Unidad 6: escalabilidad y virtualización
