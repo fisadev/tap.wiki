@@ -6,8 +6,9 @@
 
 # Slides
 
-- [Intro Materia](https://fisadev.github.io/tap/slides/intro_materia.html)
+- [Intro a la materia](https://fisadev.github.io/tap/slides/intro_materia.html)
 - [Performance](https://fisadev.github.io/tap/slides/performance.html)
-- [Concurrencia y Paralelismo](https://fisadev.github.io/tap/slides/concurrency.html)
-- [Arquitectura de la Web](https://fisadev.github.io/tap/slides/web.html)
+- [Concurrencia y paralelismo](https://fisadev.github.io/tap/slides/concurrency.html)
+- [Arquitectura de la web](https://fisadev.github.io/tap/slides/web.html)
 - [Texto y búsqueda](https://fisadev.github.io/tap/slides/text.html)
+- [Herramientas de desarrollo moderno](https://fisadev.github.io/tap/slides/dev_tools.html)
