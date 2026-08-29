@@ -32,7 +32,7 @@
 - Unicode y encodings
 - Búsqueda de texto completo
 
-### Unidad 5: proyectos modernos
+### Unidad 5: herramientas de desarrollo modernas
 
 - Git, branches, tags, merge vs rebase, y git flow
 - Pull/Merge requests, reviews de código
