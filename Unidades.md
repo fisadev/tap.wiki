@@ -41,7 +41,6 @@
 
 ### Unidad 6: escalabilidad y virtualización
 
-- Automatic deploys, infraestructure as code
 - Máquinas virtuales y containers
 - Docker, imagenes, orquestadores
 - Balanceo y auto scaling
@@ -49,6 +48,7 @@
 
 ### Unidad 7: PaaS y observabilidad
 
+- Automatic deploys, infraestructure as code
 - PaaS (Plataformas-como-servicio), concepto, servicios típicos
 - Logging
 - Tracing, distributed tracing
