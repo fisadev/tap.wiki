@@ -13,3 +13,7 @@
 - [Texto y búsqueda](https://fisadev.github.io/tap/slides/text.html)
 - [Herramientas de desarrollo moderno](https://fisadev.github.io/tap/slides/dev_tools.html)
 - [Escalabilidad y virtualización](https://fisadev.github.io/tap/slides/scaling.html)
+
+# Entregas 2026
+
+- [Entrega 0](2026_Entrega0). Fecha límite: 08/08/2026.
