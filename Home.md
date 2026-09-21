@@ -13,6 +13,7 @@
 - [Texto y búsqueda](https://fisadev.github.io/tap/slides/text.html)
 - [Herramientas de desarrollo moderno](https://fisadev.github.io/tap/slides/dev_tools.html)
 - [Escalabilidad y virtualización](https://fisadev.github.io/tap/slides/scaling.html)
+- [PaaS y Observabilidad](https://fisadev.github.io/tap/slides/paas_observability.html)
 
 # Entregas 2026
 
