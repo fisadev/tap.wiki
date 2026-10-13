@@ -19,3 +19,4 @@
 
 - [Entrega 0](2026_Entrega0). Fecha límite: 08/09/2026.
 - [Entrega 1](2026_Entrega1). Fecha límite: 13/10/2026.
+- [Correcciones 2026](https://docs.google.com/spreadsheets/d/1dhy01hiFVf-_uC-CbQfZq75cnxAfgwSxqNmRXnAtvGg/edit?usp=sharing)
