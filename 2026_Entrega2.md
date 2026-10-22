@@ -69,8 +69,8 @@
 
 - Comentarios en las publicaciones.
 - Puntuación con estrellitas.
-- Consultar y traer por API un libre deuda en base a la patente.
 - Validación de locales reales, que aparezcan diferentes visualmente, primeros en las búsquedas, y priorizados en el mapa.
+- Botón de "cómo llegar" que utilizando alguna API de mapas, muestre la ruta desde la ubicación del usuario hasta el local.
 
 # Grupo 9
 
