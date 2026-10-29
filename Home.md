@@ -22,4 +22,4 @@
 - [Entrega 1](2026_Entrega1). Fecha límite: 13/10/2026.
 - [Entrega 2](2026_Entrega2). Fecha límite: 27/10/2026.
 - [Items Pendientes Entregas](2026_ItemsPendientesEntregas). Fecha límite: 02/11/2026.
-- [Correcciones](https://docs.google.com/spreadsheets/d/1dhy01hiFVf-_uC-CbQfZq75cnxAfgwSxqNmRXnAtvGg/edit?usp=sharing)
+- [Correcciones y Notas](https://docs.google.com/spreadsheets/d/1dhy01hiFVf-_uC-CbQfZq75cnxAfgwSxqNmRXnAtvGg/edit?usp=sharing)
