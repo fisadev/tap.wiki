@@ -3,7 +3,6 @@
 - [Condiciones de aprobación y promoción](Condiciones)
 - [Unidades de temas](Unidades)
 - [Grupo de discusión](https://groups.google.com/g/topicos-avanzados-programacion)
-- [Grupos 2026](Grupos2026)
 
 # Slides
 
@@ -16,8 +15,9 @@
 - [Escalabilidad y virtualización](https://fisadev.github.io/tap/slides/scaling.html)
 - [PaaS y Observabilidad](https://fisadev.github.io/tap/slides/paas_observability.html)
 
-# Entregas 2026
+# Curso 2026
 
+- [Grupos](Grupos2026)
 - [Entrega 0](2026_Entrega0). Fecha límite: 08/09/2026.
 - [Entrega 1](2026_Entrega1). Fecha límite: 13/10/2026.
 - [Entrega 2](2026_Entrega2). Fecha límite: 27/10/2026.
