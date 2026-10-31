@@ -2,7 +2,7 @@
 
 ### Items Pendientes
 
-- En el repo no vemos nada de uso de doppler. Les faltó pushear esa parte?
+- Ninguno! :D
 - [opcional] Idealmente al correr localmente también se debería usar una instancia de MongoDB local. Pero no es grave.
 
 # Grupo 2
@@ -15,8 +15,7 @@
 
 ### Items Pendientes
 
-- Recuerden avisarnos si les aprueban el bot en la store de extensiones de Firefox.
-- En la entrega habíamos definido dos modos: auto (el bot manda las palabras solo) o manual (el usuario presiona Enter para mandar la palabra). Entendemos que falta el segundo modo.
+- Ninguno! :D
 
 # Grupo 4
 
@@ -28,7 +27,8 @@
 
 ### Items Pendientes
 
-- El repo está vacío. Para aprobar las entregas tiene que estar todo subido.
+- La aplicación no está corriendo localmente con Docker. Se usa compose para levantar PostgreSQL, pero la app en si misma no está dockerizada (era parte de la Entrega 1).
+- [opcional] Estaría bueno incluir algún mecanismo de autenticación con redes sociales (OAuth), pero no es obligatorio.
 
 # Grupo 6
 
@@ -46,8 +46,7 @@
 
 ### Items Pendientes
 
-- Recuerden mergear a `main` también para que el repo no parezca estar vacío a primera vista.
-- La aplicación no está corriendo localmente con Docker. Se usa compose para levantar otros servicios, pero la app en sí no está dockerizada.
+- Ninguno! :D
 
 # Grupo 9
 
@@ -65,4 +64,4 @@
 
 ### Items Pendientes
 
-- Por las dudas, recuerden mergear a `main` que está un poco desactualizado. Lo de la entrega 2 está realmente deployado?
+- Ninguno! :D
