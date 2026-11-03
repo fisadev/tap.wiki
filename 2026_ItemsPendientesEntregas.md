@@ -27,8 +27,7 @@
 
 ### Items Pendientes
 
-- La aplicación no está corriendo localmente con Docker. Se usa compose para levantar PostgreSQL, pero la app en si misma no está dockerizada (era parte de la Entrega 1).
-- [opcional] Estaría bueno incluir algún mecanismo de autenticación con redes sociales (OAuth), pero no es obligatorio.
+- Ninguno! :D
 
 # Grupo 6
 
