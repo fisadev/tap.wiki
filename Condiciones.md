@@ -7,6 +7,7 @@
 
 - Aprobación del parcial o recuperatorio con 80% o más.
 - Aprobación del trabajo práctico opcional (incluyendo exposición).
+- Participar y dar feedback en la presentación final de trabajos prácticos.
 
 # Condiciones para aprobar la materia con examen final
 
