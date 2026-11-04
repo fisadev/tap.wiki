@@ -1,6 +1,7 @@
 # Condiciones para regularizar la materia
 
 - Aprobación del parcial o recuperatorio con 60% o más.
+- Participar y dar feedback en la presentación final de trabajos prácticos.
 
 # Condiciones para aprobar la materia sin examen final (promoción)
 
